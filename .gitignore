@@ -1,0 +1,39 @@
+# Dependencies
+**/node_modules/
+**/.pnp
+**/.pnp.js
+
+# Testing
+**/coverage
+
+# Production
+**/build
+**/dist
+
+# Environment
+**/.env
+**/.env.local
+**/.env.production
+**/serviceAccountKey.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+**/.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Expo
+**/.expo/
+**/.expo-shared/
+**/web-build/
+
+# Cache
+**/.cache/
